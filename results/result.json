@@ -1,0 +1,17 @@
+{
+ "name": "cbc_zhang",
+ "group": "CAL_C",
+ "stage": "S-run",
+ "verdict": "pass",
+ "reason": "below the start value, held-out reprojection error below 1 px",
+ "metric": "focal length error % (lower is better)",
+ "value": 0.0145,
+ "chance": 27.0032,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.031,
+ "gpu": "-1",
+ "seed": 777,
+ "date": "2026-12-26 07:02",
+ "notes": "Zhang 2000 calibration, OpenCV calibrateCamera, 5 distortion coefficients, corners from findChessboardCornersSB; rendered images, no real camera; opencv 4.14.0, 10 cameras, reprojection RMS 0.028 px (held-out views 0.024 px), principal point error 0.19 px, 0 of 200 boards missed; 113 s CPU; seed 777"
+}
